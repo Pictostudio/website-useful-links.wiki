@@ -3,5 +3,5 @@ Intended for myself, this webpage is to be used in browsers that all you to open
 
 ## Customisation
 What can be customised? Well I'll show you below:
-* Section Colours
+* [Section Colours](https://github.com/Pictostudio/website-useful-links/wiki/colour‐customisation)
 * Icons (Font Awesome)
